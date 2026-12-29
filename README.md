@@ -4,6 +4,11 @@
 
 `Unity 6` `C#` `URP 2D` `Cinemachine` `2D`
 
+![타이틀 화면](Screenshots/01-title.jpg)
+![준비 구역](Screenshots/02-ready-room.jpg)
+![Stage 1 전투](Screenshots/03-combat.jpg)
+![시간 정지 중 사격](Screenshots/04-time-stop.jpg)
+
 ## 주요 기능
 
 - **시간 정지 스킬**: 스태미나를 써서 시간을 멈춥니다. 스태미나가 없으면 체력을 대신 씁니다. 멈춘 동안 쏜 총알은 공중에 머뭅니다.
